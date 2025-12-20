@@ -8,18 +8,17 @@ coffe = CoffeeMaker()
 
 money_machine = MoneyMachine()
 
-
 process = True
 
 while process:
     answer = input(f"What would you like?{menu.get_items()}: ")
-
 
     if answer == "off":
        process = False
 
     if answer == "report":
         coffe.report()
+        money_machine.report()
 
     if menu.find_drink(answer):
        if coffe.is_resource_sufficient(menu.find_drink(answer)):
