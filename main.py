@@ -3,12 +3,11 @@ from coffee_maker import CoffeeMaker
 from money_machine import MoneyMachine
 
 menu = Menu()
-print(menu.get_items())
-# print(menu.find_drink())
+
 coffe = CoffeeMaker()
-print(coffe)
+
 money_machine = MoneyMachine()
-print(money_machine)
+
 
 process = True
 
